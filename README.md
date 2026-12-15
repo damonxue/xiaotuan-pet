@@ -1,7 +1,7 @@
 # xiaotuan-pet
 
 「阿团桌宠」的跨平台：**Rust + Tauri 2 + Svelte 5**。
-Windows(x64/arm64) 与 macOS(x86_64/aarch64) 四 target 同一份代码。真实美术/音效已从原应用接入。
+Windows(x64/arm64) 与 macOS(x86_64/aarch64) 四 target 同一份代码。
 
 ## 形态与嘿咻（核心语义）
 
